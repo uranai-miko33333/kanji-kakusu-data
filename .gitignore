@@ -1,0 +1,40 @@
+# Authentication and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Source and private data
+*.sql
+*.sqlite
+*.sqlite3
+cookies*.json
+auth*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Test artifacts and screenshots
+test-results/
+playwright-report/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+~$*
